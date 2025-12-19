@@ -1,0 +1,13 @@
+# Apache Log Bandwidth Analyzer Dependencies
+# This script uses only Python standard library - NO external dependencies needed!
+
+# The following modules are used (all built-in):
+# - pathlib (file path handling)
+# - gzip (compressed file support)
+# - csv (CSV file writing)
+# - re (regex parsing)
+# - collections.defaultdict (data aggregation)
+# - urllib.parse (URL parsing)
+
+# Simply run with Python 3.8+:
+# python ap_access.py
